@@ -31,7 +31,28 @@ input[type=range]{padding:0}
 #marginNote{margin-top:14px;background:#f0f7ee;border:1px solid #cfe3cb;color:var(--good);border-radius:8px;padding:10px 14px;font-size:14px}
 @media print{body{background:#fff}.wrap{padding:0}header,.editor{display:none!important}
 .grid{grid-template-columns:1fr}.card{border:0;padding:0}#marginNote{display:none!important}}
-</style></head><body><div class="wrap">
+</style><style id="premium-polish-v2">
+/* premium-polish v2 */
+html{scroll-behavior:smooth}
+::selection{background:rgba(56,189,248,.35)}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+button,.btn,input,select,textarea,a{transition:transform .18s ease,box-shadow .18s ease,filter .18s ease,border-color .18s ease}
+button,.btn{border-radius:12px}
+button:hover,.btn:hover{transform:translateY(-2px);filter:brightness(1.08);box-shadow:0 12px 28px rgba(2,6,23,.28)}
+button:active,.btn:active{transform:translateY(0) scale(.98)}
+input,select,textarea{border-radius:10px}
+input:focus,select:focus,textarea:focus{outline:none;box-shadow:0 0 0 3px rgba(56,189,248,.45)}
+:focus-visible{outline:3px solid rgba(56,189,248,.7);outline-offset:2px}
+.card,.panel,section,article,.tile{box-shadow:0 14px 36px rgba(2,6,23,.18),inset 0 1px 0 rgba(255,255,255,.14)}
+h1,h2{letter-spacing:.01em}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-thumb{background:linear-gradient(#38bdf8,#7c3aed);border-radius:99px}
+@keyframes ppFloatIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+body>*{animation:ppFloatIn .55s ease both}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}body>*{animation:none}button,.btn,input,select,textarea,a{transition:none}}
+@media (max-width:640px){img,canvas,video{max-width:100%;height:auto}}
+</style>
+</head><body><div class="wrap">
 <header><div><h1>Quote Builder</h1><p class="sub">Price a home-services job — labor, materials, markup — and hand the customer a clean printable quote.</p></div>
 <div style="display:flex;gap:8px"><button id="newQuote">New quote</button>
 <button class="primary" onclick="window.print()">Print / Save PDF</button></div></header>
