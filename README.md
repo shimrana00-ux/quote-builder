@@ -1,5 +1,7 @@
 # Quote Builder
 
+**Live:** https://shimrana00-ux.github.io/quote-builder/
+
 Estimates for home-services work: plumbing, electrical, HVAC, carpentry,
 painting, and the rest. Price the job the way contractors actually price it -
 labor lines, material lines, a markup on cost - then print a clean quote the
